@@ -9,8 +9,10 @@ simpler representations, unusual points and items that occur together. The code
 is written for learning, so every model is short and starts with a plain
 explanation of how it works.
 
-This is the companion to
-[Supervised Learning from Scratch](https://github.com/Eahiya/supervised-learning).
+This is the second part of a series:
+[Supervised Learning](https://github.com/Eahiya/supervised-learning) ·
+**Unsupervised Learning** ·
+[Reinforcement Learning](https://github.com/Eahiya/reinforcement-learning)
 
 ## Contents
 
