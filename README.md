@@ -12,7 +12,8 @@ explanation of how it works.
 This is the second part of a series:
 [Supervised Learning](https://github.com/Eahiya/supervised-learning) ·
 **Unsupervised Learning** ·
-[Reinforcement Learning](https://github.com/Eahiya/reinforcement-learning)
+[Reinforcement Learning](https://github.com/Eahiya/reinforcement-learning) ·
+[Deep Learning](https://github.com/Eahiya/deep-learning)
 
 ## Contents
 
