@@ -13,7 +13,8 @@ This is the second part of a series:
 [Supervised Learning](https://github.com/Eahiya/supervised-learning) ·
 **Unsupervised Learning** ·
 [Reinforcement Learning](https://github.com/Eahiya/reinforcement-learning) ·
-[Deep Learning](https://github.com/Eahiya/deep-learning)
+[Deep Learning](https://github.com/Eahiya/deep-learning) ·
+[Natural Language Processing](https://github.com/Eahiya/naturallanguage-processing)
 
 ## Contents
 
