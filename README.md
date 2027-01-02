@@ -16,7 +16,8 @@ This is the second part of a series:
 [Deep Learning](https://github.com/Eahiya/deep-learning) ·
 [Natural Language Processing](https://github.com/Eahiya/naturallanguage-processing) ·
 [Computer Vision](https://github.com/Eahiya/computer-vision) ·
-[Recommender Systems](https://github.com/Eahiya/recommender-systems)
+[Recommender Systems](https://github.com/Eahiya/recommender-systems) ·
+[Time Series Forecasting](https://github.com/Eahiya/time-series-forecasting)
 
 ## Contents
 
